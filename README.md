@@ -61,10 +61,10 @@
 
 <div>
 
-**Bereitgestellte ZIP-Release-Pakete und Systemressourcen von STORM fuer die Wartung und Einrichtung der Nintendo Switch.**
+**Bereitgestellte ZIP-Release-Pakete und Systemressourcen von STORM für die Wartung und Einrichtung der Nintendo Switch.**
 
-- Vorkonfigurierte ZIP-Pakete im Bereich Releases fuer den sofortigen Einsatz ohne manuelles Kompilieren.
-- Separate Archivpakete fuer unterschiedliche Systemumgebungen der Nintendo Switch.
+- Vorkonfigurierte ZIP-Pakete im Bereich Releases für den sofortigen Einsatz ohne manuelles Kompilieren.
+- Separate Archivpakete für unterschiedliche Systemumgebungen der Nintendo Switch.
 - Portables Deployment durch einfaches Entpacken auf eine microSD-Karte bei erhaltener Ordnerstruktur.
 - Schlanke Repository-Struktur mit dem Verzeichnis assets und der Dokumentation in README.md.
 
